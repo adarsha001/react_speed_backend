@@ -9,5 +9,8 @@
   "author": "",
   "license": "ISC",
   "keywords": [],
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
 }
