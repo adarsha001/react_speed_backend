@@ -1,9 +1,10 @@
 require('dotenv').config();
 const express = require('express');
+const cors = require('cors');
 const app = express();
 
 const authRoutes = require('./routes/auth');
-
+app.use(cors());
 // Mount the auth routes
 app.use('/auth', authRoutes);
 
